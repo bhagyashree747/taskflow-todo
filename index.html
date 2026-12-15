@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TaskFlow: To-Do Manager</title>
+<meta name="claude:search" content="A to-do list and task manager demo with login, priorities, due dates, search, filters and a progress bar.">
+<link rel="stylesheet" href="style.css"></head><body><main>
+<h1>TaskFlow</h1>
+<section id="auth">
+<p>Log in to see your tasks. New here? Enter a name and password, then create an account.</p>
+<div class="row"><input id="user" class="grow" placeholder="Username" aria-label="Username"><input id="pass" class="grow" type="password" placeholder="Password" aria-label="Password"></div>
+<div class="row"><button class="p" id="login">Log in</button><button id="reg">Create account</button><button id="reset">Reset password</button></div>
+<p id="msg" role="status"></p></section>
+<section id="app" hidden>
+<div class="row"><span class="grow" id="hello"></span><button id="out">Log out</button></div>
+<progress id="bar" max="1" value="0"></progress><div id="count"></div><p id="remind"></p>
+<form id="form" class="row"><input id="title" class="grow" placeholder="What needs doing?" aria-label="Task" required>
+<select id="pri" aria-label="Priority"><option>High</option><option selected>Medium</option><option>Low</option></select>
+<input id="due" type="date" aria-label="Due date"><button class="p" id="save">Add task</button></form>
+<div class="row"><input id="q" class="grow" placeholder="Search tasks" aria-label="Search"><select id="show" aria-label="Filter"><option>All</option><option>Pending</option><option>Completed</option></select></div>
+<ul id="list"></ul></section>
+</main><script src="script.js"></script></body></html>
